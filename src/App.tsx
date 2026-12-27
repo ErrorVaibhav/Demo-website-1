@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ClinicMap } from './components/ClinicMap';
+import { ClinicTourSection } from './components/ClinicTourSection';
 import { DoctorsSection } from './components/DoctorsSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
@@ -84,9 +85,11 @@ export default function App() {
 
         <TreatmentsSection onSelectTreatment={prefillAndFocusInquiry} />
 
+        <ClinicTourSection />
+
         <section
           id="map-section"
-          className="py-12 md:py-16 bg-clinic-surface scroll-mt-16"
+          className="py-12 md:py-16 bg-clinic-surface-low scroll-mt-16"
         >
           <div className="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <ClinicMap />

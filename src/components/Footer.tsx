@@ -7,7 +7,7 @@ const FOOTER_WA_URL = buildWhatsAppUrl(
 
 export function Footer() {
   return (
-    <footer className="bg-clinic-surface-low border-t border-clinic-outline-variant py-8 md:py-10">
+    <footer className="bg-clinic-surface border-t border-clinic-outline-variant py-8 md:py-10">
       <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row md:items-center justify-between gap-5">
         <div className="flex flex-col gap-1">
           <span className="font-display font-semibold text-base text-clinic-ink">
@@ -27,6 +27,9 @@ export function Footer() {
           </a>
           <a href="#services" className="hover:text-clinic-primary transition-colors">
             Treatments
+          </a>
+          <a href="#clinic-tour" className="hover:text-clinic-primary transition-colors">
+            Clinic Tour
           </a>
           <a href="#map-section" className="hover:text-clinic-primary transition-colors">
             Google Map

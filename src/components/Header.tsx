@@ -34,16 +34,16 @@ export function Header() {
             Treatments
           </a>
           <a
+            href="#clinic-tour"
+            className="hover:text-clinic-primary hover:underline underline-offset-4 decoration-clinic-primary/50 transition-colors whitespace-nowrap shrink-0"
+          >
+            Clinic Tour
+          </a>
+          <a
             href="#map-section"
             className="hover:text-clinic-primary hover:underline underline-offset-4 decoration-clinic-primary/50 transition-colors whitespace-nowrap shrink-0"
           >
             Location &amp; Map
-          </a>
-          <a
-            href="#whatsapp-inquiry"
-            className="hover:text-clinic-primary hover:underline underline-offset-4 decoration-clinic-primary/50 transition-colors whitespace-nowrap shrink-0"
-          >
-            WhatsApp Inquiry
           </a>
         </nav>
 

@@ -182,6 +182,80 @@ export const TREATMENT_OPTIONS: TreatmentName[] = [
   'Cosmetic Consultation',
 ];
 
+export interface ClinicSpace {
+  id: string;
+  title: string;
+  category: 'front' | 'clinical';
+  categoryLabel: string;
+  locationNote: string;
+  description: string;
+  imageUrl: string;
+  imageAlt: string;
+}
+
+export const CLINIC_SPACES: ClinicSpace[] = [
+  {
+    id: 'clinic-front',
+    title: 'Clinic Front & Entrance',
+    category: 'front',
+    categoryLabel: 'Exterior',
+    locationNote: '412 Alder St · Street-level access',
+    description:
+      'Step straight in from SW Alder Street through our sunlit oak-and-glass storefront, with step-free entry and courtyard parking just behind the building.',
+    imageUrl: '/src/assets/images/clinic_exterior_front_1798376951433.jpg',
+    imageAlt:
+      'Exterior storefront entrance of Alder & Grove Dental framed in warm white oak and black steel windows with planted olive shrubs',
+  },
+  {
+    id: 'reception-desk',
+    title: 'Reception Desk',
+    category: 'front',
+    categoryLabel: 'Reception',
+    locationNote: 'Suite 2B · Check-in lounge',
+    description:
+      'A calm, unhurried welcome counter in fluted white oak and honed travertine where our coordinators handle scheduling, insurance, and same-day inquiries.',
+    imageUrl: '/src/assets/images/clinic_reception_desk_1798376954526.jpg',
+    imageAlt:
+      'Close view of the fluted white oak and travertine reception desk with a warm ceramic lamp and eucalyptus vase',
+  },
+  {
+    id: 'doctor-cabin',
+    title: 'Doctor Consultation Cabin',
+    category: 'clinical',
+    categoryLabel: 'Consultation',
+    locationNote: 'Private room · Treatment planning',
+    description:
+      'Sit down face-to-face away from the dental chair to review 3D scans, discuss transparent fee options, and ask questions without feeling rushed.',
+    imageUrl: '/src/assets/images/doctor_cabin_consult_1798376955647.jpg',
+    imageAlt:
+      'Sunlit private dentist consultation cabin with a warm oak desk, linen patient chairs, shelving, and garden view window',
+  },
+  {
+    id: 'treatment-suite',
+    title: 'Treatment Suite',
+    category: 'clinical',
+    categoryLabel: 'Operatory',
+    locationNote: 'Suites 1–3 · Daylight rooms',
+    description:
+      'Quiet, daylight-filled treatment suites equipped with ergonomic chairs, low-dose digital imaging, and frosted garden windows for privacy.',
+    imageUrl: '/src/assets/images/treatment_suite_chair_1798376953978.jpg',
+    imageAlt:
+      'Clean modern dental treatment suite with cream ergonomic chair, white oak cabinetry, and frosted window letting in daylight',
+  },
+  {
+    id: 'waiting-lounge',
+    title: 'Courtyard Waiting Lounge',
+    category: 'front',
+    categoryLabel: 'Lounge',
+    locationNote: 'Garden wing · Complimentary tea',
+    description:
+      'Pause before your appointment on low linen seating overlooking our quiet landscaped courtyard garden with filtered water and herbal tea.',
+    imageUrl: '/src/assets/images/waiting_lounge_courtyard_1798376954349.jpg',
+    imageAlt:
+      'Patient waiting lounge with linen sofa, sage cushions, oak slat wall, and open glass doors to a green courtyard garden',
+  },
+];
+
 export const DEFAULT_INQUIRY: InquiryDraft = {
   name: '',
   doctor: 'First Available Doctor',

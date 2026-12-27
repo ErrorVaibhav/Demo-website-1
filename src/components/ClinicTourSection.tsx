@@ -73,11 +73,6 @@ export function ClinicTourSection() {
     );
   }
 
-  const gridClass =
-    filter === 'clinical'
-      ? 'grid-cols-1 md:grid-cols-2'
-      : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3';
-
   return (
     <section
       id="clinic-tour"
@@ -93,7 +88,7 @@ export function ClinicTourSection() {
               A calm space built around daylight and comfort
             </h2>
             <p className="text-[15px] md:text-[17px] leading-[1.5] text-clinic-ink-muted">
-              Take a look at our storefront entrance, reception lounge, private doctor cabins, and daylight treatment suites before your first visit.
+              Take a look at our storefront entrance, reception lounge, private doctor cabins, 3D imaging suite, and daylight treatment rooms before your first visit.
             </p>
           </div>
 
@@ -124,64 +119,51 @@ export function ClinicTourSection() {
           </div>
         </div>
 
-        <div className={`grid ${gridClass} gap-5 md:gap-6 items-stretch`}>
-          {visibleSpaces.map((space, idx) => {
-            const isFeaturedWide = filter === 'all' && idx === 0;
-            return (
-              <article
-                key={space.id}
-                className={`group bg-clinic-surface-lowest border border-clinic-outline-variant rounded-md overflow-hidden flex flex-col h-full transition-colors hover:border-clinic-primary ${
-                  isFeaturedWide ? 'md:col-span-2 lg:col-span-2' : ''
-                }`}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 items-stretch">
+          {visibleSpaces.map((space, idx) => (
+            <article
+              key={space.id}
+              className="group bg-clinic-surface-lowest border border-clinic-outline-variant rounded-md overflow-hidden flex flex-col h-full transition-colors hover:border-clinic-primary"
+            >
+              <button
+                type="button"
+                onClick={() => setActiveIndex(idx)}
+                aria-label={`Open full view of ${space.title}`}
+                className="relative w-full text-left overflow-hidden bg-clinic-surface-low border-b border-clinic-outline-variant cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-clinic-primary"
               >
-                <button
-                  type="button"
-                  onClick={() => setActiveIndex(idx)}
-                  aria-label={`Open full view of ${space.title}`}
-                  className="relative w-full text-left overflow-hidden bg-clinic-surface-low border-b border-clinic-outline-variant cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-clinic-primary"
-                >
-                  <div
-                    className={
-                      isFeaturedWide
-                        ? 'h-64 sm:h-80 lg:h-[340px]'
-                        : filter === 'all' && idx === 1
-                          ? 'h-60 sm:h-72 lg:h-[340px]'
-                          : 'h-60 sm:h-64 lg:h-[260px]'
-                    }
-                  >
-                    <ClinicImage
-                      src={space.imageUrl}
-                      alt={space.imageAlt}
-                      className="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.025]"
-                      fallbackLabel={space.title}
-                    />
-                  </div>
-                  <span
-                    aria-hidden="true"
-                    className="absolute bottom-3 right-3 inline-flex items-center justify-center w-8 h-8 rounded-md bg-clinic-surface-lowest/90 border border-clinic-outline-variant text-clinic-ink opacity-90 group-hover:opacity-100 transition-opacity"
-                  >
-                    <Expand className="w-3.5 h-3.5" />
-                  </span>
-                </button>
-
-                <div className="p-5 flex flex-col gap-1.5 flex-1">
-                  <div className="flex items-center gap-2 text-xs text-clinic-ink-muted">
-                    <span className="font-medium text-clinic-secondary">
-                      {space.categoryLabel}
-                    </span>
-                    <span aria-hidden="true">·</span>
-                    <span className="font-mono text-[12px]">{space.locationNote}</span>
-                  </div>
-                  <h3 className="font-display font-semibold text-[20px] leading-[1.25] text-clinic-ink">
-                    {space.title}
-                  </h3>
-                  <p className="text-[14px] md:text-[15px] leading-[1.5] text-clinic-ink-muted">
-                    {space.description}
-                  </p>
+                <div className="h-60 sm:h-64">
+                  <ClinicImage
+                    src={space.imageUrl}
+                    alt={space.imageAlt}
+                    className="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.025]"
+                    fallbackLabel={space.title}
+                  />
                 </div>
-              </article>
-            );
-          })}
+                <span
+                  aria-hidden="true"
+                  className="absolute bottom-3 right-3 inline-flex items-center justify-center w-8 h-8 rounded-md bg-clinic-surface-lowest/90 border border-clinic-outline-variant text-clinic-ink opacity-90 group-hover:opacity-100 transition-opacity"
+                >
+                  <Expand className="w-3.5 h-3.5" />
+                </span>
+              </button>
+
+              <div className="p-5 flex flex-col gap-1.5 flex-1">
+                <div className="flex items-center gap-2 text-xs text-clinic-ink-muted">
+                  <span className="font-medium text-clinic-secondary">
+                    {space.categoryLabel}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span className="font-mono text-[12px]">{space.locationNote}</span>
+                </div>
+                <h3 className="font-display font-semibold text-[20px] leading-[1.25] text-clinic-ink">
+                  {space.title}
+                </h3>
+                <p className="text-[14px] md:text-[15px] leading-[1.5] text-clinic-ink-muted">
+                  {space.description}
+                </p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
 

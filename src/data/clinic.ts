@@ -1,3 +1,14 @@
+import heroDentalClinicImg from '../assets/images/hero_dental_clinic_1797786476868.jpg';
+import doctorPriyaNairImg from '../assets/images/doctor_priya_nair_1797786479452.jpg';
+import doctorMarcusVanceImg from '../assets/images/doctor_marcus_vance_1797786478481.jpg';
+import doctorElenaRostovaImg from '../assets/images/doctor_elena_rostova_1797786479132.jpg';
+import clinicExteriorFrontImg from '../assets/images/clinic_exterior_front_1798376951433.jpg';
+import clinicReceptionDeskImg from '../assets/images/clinic_reception_desk_1798376954526.jpg';
+import doctorCabinConsultImg from '../assets/images/doctor_cabin_consult_1798376955647.jpg';
+import treatmentSuiteChairImg from '../assets/images/treatment_suite_chair_1798376953978.jpg';
+import waitingLoungeCourtyardImg from '../assets/images/waiting_lounge_courtyard_1798376954349.jpg';
+import clinicImagingSuiteImg from '../assets/images/clinic_imaging_suite_1798377567882.jpg';
+
 export type DoctorName =
   | 'First Available Doctor'
   | 'Dr. Priya Nair, DDS'
@@ -64,7 +75,7 @@ export const CLINIC = {
   addressFull: '412 Alder Street, Suite 2B, Portland, OR 97205',
   parkingNote: 'Free 2-hour patient parking behind the courtyard.',
   googleMapsUrl: 'https://maps.google.com/?q=412+Alder+Street+Portland+OR+97205',
-  heroImageUrl: '/src/assets/images/hero_dental_clinic_1797786476868.jpg',
+  heroImageUrl: heroDentalClinicImg,
   heroImageAlt:
     'Sunlit reception and consultation lounge at Alder & Grove Dental with warm white oak slats, travertine desk, and indoor plants',
 } as const;
@@ -85,7 +96,7 @@ export const DOCTORS: Doctor[] = [
     languages: 'English, Hindi, Malayalam',
     languagesMobile: 'EN / HI / ML',
     defaultTreatment: 'Routine Checkup & Cleaning',
-    imageUrl: '/src/assets/images/doctor_priya_nair_1797786479452.jpg',
+    imageUrl: doctorPriyaNairImg,
     imageAlt: 'Portrait of Dr. Priya Nair, DDS wearing deep forest teal scrubs',
   },
   {
@@ -103,7 +114,7 @@ export const DOCTORS: Doctor[] = [
     languages: 'English, Spanish',
     languagesMobile: 'EN / ES',
     defaultTreatment: 'Implants & Crowns',
-    imageUrl: '/src/assets/images/doctor_marcus_vance_1797786478481.jpg',
+    imageUrl: doctorMarcusVanceImg,
     imageAlt: 'Portrait of Dr. Marcus Vance, DMD wearing deep forest teal scrubs',
   },
   {
@@ -121,7 +132,7 @@ export const DOCTORS: Doctor[] = [
     languages: 'English, Russian',
     languagesMobile: 'EN / RU',
     defaultTreatment: 'Clear Aligners / Braces',
-    imageUrl: '/src/assets/images/doctor_elena_rostova_1797786479132.jpg',
+    imageUrl: doctorElenaRostovaImg,
     imageAlt: 'Portrait of Dr. Elena Rostova, DDS wearing deep forest teal scrubs',
   },
 ];
@@ -202,7 +213,7 @@ export const CLINIC_SPACES: ClinicSpace[] = [
     locationNote: '412 Alder St · Street-level access',
     description:
       'Step straight in from SW Alder Street through our sunlit oak-and-glass storefront, with step-free entry and courtyard parking just behind the building.',
-    imageUrl: '/src/assets/images/clinic_exterior_front_1798376951433.jpg',
+    imageUrl: clinicExteriorFrontImg,
     imageAlt:
       'Exterior storefront entrance of Alder & Grove Dental framed in warm white oak and black steel windows with planted olive shrubs',
   },
@@ -214,7 +225,7 @@ export const CLINIC_SPACES: ClinicSpace[] = [
     locationNote: 'Suite 2B · Check-in lounge',
     description:
       'A calm, unhurried welcome counter in fluted white oak and honed travertine where our coordinators handle scheduling, insurance, and same-day inquiries.',
-    imageUrl: '/src/assets/images/clinic_reception_desk_1798376954526.jpg',
+    imageUrl: clinicReceptionDeskImg,
     imageAlt:
       'Close view of the fluted white oak and travertine reception desk with a warm ceramic lamp and eucalyptus vase',
   },
@@ -226,7 +237,7 @@ export const CLINIC_SPACES: ClinicSpace[] = [
     locationNote: 'Private room · Treatment planning',
     description:
       'Sit down face-to-face away from the dental chair to review 3D scans, discuss transparent fee options, and ask questions without feeling rushed.',
-    imageUrl: '/src/assets/images/doctor_cabin_consult_1798376955647.jpg',
+    imageUrl: doctorCabinConsultImg,
     imageAlt:
       'Sunlit private dentist consultation cabin with a warm oak desk, linen patient chairs, shelving, and garden view window',
   },
@@ -238,7 +249,7 @@ export const CLINIC_SPACES: ClinicSpace[] = [
     locationNote: 'Suites 1–3 · Daylight rooms',
     description:
       'Quiet, daylight-filled treatment suites equipped with ergonomic chairs, low-dose digital imaging, and frosted garden windows for privacy.',
-    imageUrl: '/src/assets/images/treatment_suite_chair_1798376953978.jpg',
+    imageUrl: treatmentSuiteChairImg,
     imageAlt:
       'Clean modern dental treatment suite with cream ergonomic chair, white oak cabinetry, and frosted window letting in daylight',
   },
@@ -250,9 +261,21 @@ export const CLINIC_SPACES: ClinicSpace[] = [
     locationNote: 'Garden wing · Complimentary tea',
     description:
       'Pause before your appointment on low linen seating overlooking our quiet landscaped courtyard garden with filtered water and herbal tea.',
-    imageUrl: '/src/assets/images/waiting_lounge_courtyard_1798376954349.jpg',
+    imageUrl: waitingLoungeCourtyardImg,
     imageAlt:
       'Patient waiting lounge with linen sofa, sage cushions, oak slat wall, and open glass doors to a green courtyard garden',
+  },
+  {
+    id: 'imaging-suite',
+    title: '3D Imaging & Scan Suite',
+    category: 'clinical',
+    categoryLabel: 'Diagnostics',
+    locationNote: 'Low-dose CBCT · Digital planning',
+    description:
+      'Calm, daylight-lit digital scanning suite for radiation-free aligner impressions and precision 3D implant planning.',
+    imageUrl: clinicImagingSuiteImg,
+    imageAlt:
+      'Minimalist matte white 3D CBCT dental scanner against a warm oak slat wall beside a frosted daylight window and stone counter',
   },
 ];
 
